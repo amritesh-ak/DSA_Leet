@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/amritesh-ak/DSA_Leet/tree/master/0035-search-insert-position) |
 | [0040-combination-sum-ii](https://github.com/amritesh-ak/DSA_Leet/tree/master/0040-combination-sum-ii) |
 | [0045-jump-game-ii](https://github.com/amritesh-ak/DSA_Leet/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/amritesh-ak/DSA_Leet/tree/master/0046-permutations) |
@@ -526,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/amritesh-ak/DSA_Leet/tree/master/0035-search-insert-position) |
 | [0222-count-complete-tree-nodes](https://github.com/amritesh-ak/DSA_Leet/tree/master/0222-count-complete-tree-nodes) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/amritesh-ak/DSA_Leet/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/amritesh-ak/DSA_Leet/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
